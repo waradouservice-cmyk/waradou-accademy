@@ -21,7 +21,7 @@ export default function App() {
       .eq("publie", true)
       .order("created_at", { ascending: false })
       .then(({ data, error }) => {
-        if (error) setErreur("Impossible de charger les articles.");
+        if (error) setErreur("Impossible de charger les articles : " + error.message);
         else setArticles(data || []);
         setChargement(false);
       });
