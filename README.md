@@ -1,2 +1,2 @@
-# waradou-info-gn
-Plateforme numérique d'information WARADOU INFO GN.
+# waradou-accademy 
+Plateforme numérique d'information WARADOU ACCADEMY GN.
